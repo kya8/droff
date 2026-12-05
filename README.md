@@ -14,7 +14,9 @@ usually do not power them off cleanly. No other utils did the trick like udisks,
 so I wrote my own.
 
 ## Download
-Grab statically-linked binaries from Github actions:
+Grab statically-linked binaries from releases page.
+
+Or, from GitHub actions:
 [![Builds](https://github.com/kya8/droff/actions/workflows/build.yml/badge.svg)](https://github.com/kya8/droff/actions/workflows/build.yml)
 
 ## Build
